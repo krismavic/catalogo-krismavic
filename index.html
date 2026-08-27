@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - KrisMaVic</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff0f5;
+            color: #4a3b32;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 25px 10px;
+            background-color: #ffe4e1;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #f8c8dc;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        h1 {
+            color: #d87093;
+            margin: 0 0 10px 0;
+            font-size: 2.5em;
+        }
+
+        /* Menú de navegación */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .nav-btn {
+            background-color: #ffffff;
+            color: #d87093;
+            border: 2px solid #f8c8dc;
+            padding: 10px 20px;
+            font-size: 1em;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .nav-btn:hover, .nav-btn.active {
+            background-color: #d87093;
+            color: #ffffff;
+            border-color: #d87093;
+        }
+
+        /* Categorías */
+        .category-section {
+            display: none;
+        }
+
+        .category-section.active {
+            display: block;
+        }
+
+        .category-title {
+            text-align: center;
+            color: #c71585;
+            margin-bottom: 20px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            border: 1px solid #f8c8dc;
+            box-shadow: 0 4px 12px rgba(216, 112, 147, 0.1);
+            padding: 20px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 16px rgba(216, 112, 147, 0.2);
+        }
+
+        .product-card img {
+            max-width: 100%;
+            height: 200px;
+            object-fit: contain;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            color: #c71585;
+            margin: 10px 0;
+            font-size: 1.2em;
+        }
+
+        .product-card p {
+            font-size: 0.9em;
+            color: #666;
+            line-height: 1.4;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-weight: bold;
+            font-size: 1.3em;
+            color: #db7093;
+            background-color: #fff0f5;
+            padding: 8px 12px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>KrisMaVic</h1>
+        <p>Catálogo Exclusivo</p>
+    </header>
+
+    <!-- Botones de navegación -->
+    <nav>
+        <button class="nav-btn active" onclick="showCategory('flores')">Flores Eternas</button>
+        <button class="nav-btn" onclick="showCategory('accesorios')">Accesorios para el Cabello</button>
+    </nav>
+
+    <!-- Sección Flores Eternas -->
+    <div id="flores" class="category-section active">
+        <h2 class="category-title">Arreglos de Flores Eternas</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG7vElY1Q6qdkzILxuPrsLltd5FAsIPm8AlCsPbJfSRcnaPurvhtnrwHM&s=10" alt="Caja Romántica de Rosas y Chocolates">
+                <div>
+                    <h3>Caja Romántica de Rosas y Chocolates</h3>
+                    <p>Caja elegante decorada con un lazo en la base, que combina rosas rojas y chocolates finos en el centro.</p>
+                </div>
+                <span class="price">$12.99</span>
+            </div>
+
+            <div class="product-card">
+                <img src="https://www.tierradefloresquito.com/wp-content/uploads/2025/09/IMG_1350-copy-Photoroom-5-e1760026419801.jpg" alt="Estuche de Rosa Eterna Azul">
+                <div>
+                    <h3>Estuche de Rosa Eterna Azul</h3>
+                    <p>Estuche de regalo con fondo claro que exhibe una rosa eterna de tono azul en su interior.</p>
+                </div>
+                <span class="price">$15.99</span>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrejqqTXtmhYgjwMicBeeLFkUkhOn5cqxGWI3Xq7LSEQBPAoaTlfbN9HvT&s=10" alt="Ramo Magenta con Mariposas Doradas">
+                <div>
+                    <h3>Ramo Magenta con Mariposas Doradas</h3>
+                    <p>Ramo de rosas en tonos rosados y magenta, decorado con detalles de mariposas doradas en relieve y envoltorio artesanal.</p>
+                </div>
+                <span class="price">$9.99</span>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9IlJPMeQWHvY80Y5GT2hQrzH9fGC_U5Nuq9KTIfZC4xthpClWGEjTbPss&s=10" alt="Arreglo Circular de Flores Pastel">
+                <div>
+                    <h3>Arreglo Circular de Flores Pastel</h3>
+                    <p>Arreglo floral dispuesto sobre una estructura circular, combinando flores rosadas y blancas con follaje verde sobre una base de madera.</p>
+                </div>
+                <span class="price">$14.50</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sección Accesorios -->
+    <div id="accesorios" class="category-section">
+        <h2 class="category-title">Accesorios para el Cabello</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj8b1EjSlYT8OK2EFkbNkdLQkGmQbRC_iYqyM3-yBcDWd_DNK2FghA_SI&s=10" alt="Lazo Satinado Rosa con Perlas">
+                <div>
+                    <h3>Lazo Satinado Rosa con Perlas</h3>
+                    <p>Lazo de satén en tono rosa claro con incrustaciones de perlas a lo largo de la cinta.</p>
+                </div>
+                <span class="price">$2.49</span>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX7b-wcD8_RBI3-XhrL4G1NiHyJkn7zOtg5yyIEOedcY-3betaq1XacHQ8&s=10" alt="Moño Morado con Destellos Brillantes">
+                <div>
+                    <h3>Moño Morado con Destellos Brillantes</h3>
+                    <p>Moño amplio de tela en tono morado con destellos brillantes en la superficie.</p>
+                </div>
+                <span class="price">$1.59</span>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGubBDof7B0KEnrzv89pAxgVrLftH3ajD7_cHHH48WbJQeiQVvgQnAZog&s=10" alt="Set de Lazos Mundialistas">
+                <div>
+                    <h3>Set de Lazos Mundialistas</h3>
+                    <p>Apoya a tu selección con los colores representativos de tu equipo.</p>
+                </div>
+                <span class="price">$2.99</span>
+            </div>
+
+            <div class="product-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQ_adnczlYtjA251Z85XuwEF8VD7TuINCTbEJLmuItRdgTByABfT0uA&s=10" alt="Moño Multicolor Festivo Navideño">
+                <div>
+                    <h3>Moño Multicolor Festivo Navideño</h3>
+                    <p>Sé el alma de la fiesta con el moño navideño de KrisMaVic.</p>
+                </div>
+                <span class="price">$3.59</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script para alternar vistas -->
+    <script>
+        function showCategory(categoryId) {
+            const sections = document.querySelectorAll('.category-section');
+            const buttons = document.querySelectorAll('.nav-btn');
+
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            buttons.forEach(button => {
+                button.classList.remove('active');
+            });
+
+            document.getElementById(categoryId).classList.add('active');
+            event.currentTarget.classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
